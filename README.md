@@ -25,6 +25,7 @@ My current passion is using AI and machine learning to build more traditional Ba
 ### Education
 
 - **Stanford University:** coursework in artificial intelligence (CS221), machine learning (CS229) and deep learning (CS230)
+- **Master of Science at Georgia Tech: focus on Bayesian methods, computer vision, and reinforcement learning
 - **University of Southern California:** bachelor's degrees in mathematics and economics
 
 ### What drives me
