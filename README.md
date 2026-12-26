@@ -25,14 +25,14 @@ My current passion is using AI and machine learning to build more traditional Ba
 ### Education
 
 - **Stanford University:** coursework in artificial intelligence (CS221), machine learning (CS229) and deep learning (CS230)
-- **Master of Science at Georgia Tech: focus on Bayesian methods, computer vision, and reinforcement learning
+- **Master of Science at Georgia Tech:** focus on Bayesian methods, computer vision, and reinforcement learning
 - **University of Southern California:** bachelor's degrees in mathematics and economics
 
 ### What drives me
 
-I started in data science helping environmental and social justice startups, and I'm still driven to learn as much as I can. I also have a middling memory, so sometimes I get to learn things twice. What I enjoy most is combining ideas from work, hobbies, friends and mentors in ways that may not have been tried before.
-
-For the less official version of my biography, see [manofmystery.py](assets/manofmystery.py).
+In my most recent project, I looked at how LLMs can underserve languages spoken by small populations, 
+and continuing to work on side projects that explore where the gaps in AI can be improved to better work
+for both commercial and social environments is the most exciting area of AI for me currently.
 
 ### Contact
 
