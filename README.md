@@ -4,7 +4,7 @@
     alt="Matthew Norris: Machine Learning and Applied AI, Data Scientist and Engineer" />
 </a>
 
-I build machine learning and Bayesian models, and the data systems behind them. My work spans marketing, telecom, healthcare and energy, with geospatial analysis as a specialty. I consult through Norris Anderson.
+My current passion is using AI and machine learning to build more traditional Bayesian and time series models while using advanced data engineering methods to start on the strongest foundation. My work spans marketing, telecom, healthcare, renewable energy, and LLM translation analysis.
 
 ### Featured work
 
